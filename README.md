@@ -2,7 +2,7 @@
 
 Building at the intersection of AI, software systems, and business. Software engineering intern at **iVue Robotics** (AWS cloud infrastructure & drone ground-control software) and studying Computer Science & Mathematics at **Georgia Tech**.
 
-**Interests:** Applied ML & statistical modeling · quantitative & decision systems · robotics & autonomy · distributed cloud backends · cybersecurity · product & venture engineering
+**Interests:** Applied ML & statistical modeling · product & venture engineering · computational finance · autonomous systems · stochastic optimization & ML systems
 
 [nareshrajesh.vercel.app](https://nareshrajesh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/naresh-rajesh) · [nrajesh36@gatech.edu](mailto:nrajesh36@gatech.edu) · [nareshrajesh787@gmail.com](mailto:nareshrajesh787@gmail.com)
 
