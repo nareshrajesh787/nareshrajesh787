@@ -1,50 +1,32 @@
 ### Hi, I'm Naresh Rajesh
 
-I'm an applied ML and software engineer in Atlanta, GA — building forecasting models, full-stack web apps, and AI tools for Georgia nonprofits. Currently a software engineering intern at **iVue Robotics** and dual-enrolled in CS and math at Georgia Tech while finishing high school at West Forsyth.
+Applied ML & software engineer in Atlanta — building probabilistic forecasting engines, full-stack systems, and grounded AI applications. Software engineering intern at **iVue Robotics** (AWS telemetry pipelines & drone ground-control software) and studying CS & math at Georgia Tech.
+
+**Interests:** Bayesian & spatiotemporal modeling · optimization under uncertainty · telemetry & data pipelines · citation-gated RAG & multimodal AI · full-stack systems
 
 [nareshrajesh.vercel.app](https://nareshrajesh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/naresh-rajesh) · [nareshrajesh787@gmail.com](mailto:nareshrajesh787@gmail.com)
 
 ---
 
-#### Now
+#### Stack & skills
 
-- **iVue Robotics** — SWE intern rebuilding the drone flight-data pipeline and AWS backend (`S3`, `Lambda`, `Vue` / `Nuxt`).
-- **InnovateATL** — Co-founder of Georgia's largest high school startup pitch competition (`200+` students, `70+` teams, `10+` sponsors), expanding to NC and TN ([innovateatl.org](https://innovateatl.org/)).
-- **LearnAI** — Co-founder shipping citation-grounded AI assistants and automations used by `110+` staff across four Georgia nonprofits ([learnai-forsyth.vercel.app](https://learnai-forsyth.vercel.app/)).
-- **FBLA** — Chapter Co-President (`350` members) and Region 11 Officer (`4,500+` members across `15+` schools).
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,pytorch,sklearn,react,nextjs,vue,nuxtjs,fastapi,aws,firebase,githubactions,vercel,tailwind,postgres&perline=8" alt="Tech stack: Python, TypeScript, JavaScript, PyTorch, scikit-learn, React, Next.js, Vue, Nuxt, FastAPI, AWS, Firebase, GitHub Actions, Vercel, Tailwind CSS, PostgreSQL" />
+</p>
 
-#### Selected work
+- **ML, Modeling & AI:** Python, PyTorch, scikit-learn, LightGBM, Bayesian inference, dynamic programming, RAG / Gemini API, computer vision
+- **Full-Stack & Mobile:** TypeScript, JavaScript, React, Next.js, Vue / Nuxt, React Native, FastAPI, Django, Tailwind CSS
+- **Cloud, Data & Infra:** AWS (`S3`, `Lambda`), PostgreSQL, Firebase, GitHub Actions, Vercel, SQL
 
-- **[Undercut](https://github.com/nareshrajesh787/undercut)** ([live](https://undercut-inky.vercel.app)) — Probabilistic F1 race-strategy engine pairing a Bayesian lap-time model with a safety-car-aware pit optimizer, runnable in the browser. Cut half-distance remaining-time median error from `30.5 s` to `9.2 s` across `62` backtested races (`Python`, `Dynamic Programming`, `TypeScript`, `Next.js`).
-- **[Sargassum Forecast](https://github.com/nareshrajesh787/sargassum-forecast)** ([live](https://sargassum-forecast.vercel.app)) — Daily seaweed forecasts for 8 South Florida beaches fusing satellite AFAI, OpenDrift ocean drift, LightGBM, and a knapsack crew planner, scored publicly against citizen-science reports (`Python`, `LightGBM`, `OpenDrift`, `GitHub Actions`, `Next.js`). *Honest finding: no issue-time model beat seasonal climatology on held-out 2025–2026.*
-- **[LearnAI Nonprofit Assistants](https://github.com/nareshrajesh787/mentorme-chatbot)** ([MentorMe](https://mentorme-chatbot.vercel.app) · [Autrey Mill](https://autrey-mill-chatbot.vercel.app)) — Grounded bilingual (English/Spanish) RAG chatbots that answer strictly from approved nonprofit docs with source citations and daily content sync (`Next.js`, `TypeScript`, `Gemini File Search`).
-- **[SpeechScore](https://github.com/nareshrajesh787/SpeechScore)** ([live](https://speech-score.vercel.app/)) — Full-stack speech coaching studio that transcribes practice talks and scores pacing, clarity, and filler words against a rubric (`React`, `FastAPI`, `AssemblyAI`, `Gemini`, `Firebase`).
-- **[Clarity](https://github.com/nareshrajesh787/Clarity)** — Multimodal mobile app analyzing facial expression, vocal tone, and text sentiment from daily video check-ins (`React Native`, `Expo`, `Computer Vision`, `Gemini`).
+#### Selected projects
 
-#### Core stack
-
-- **ML & Data:** Python, PyTorch, scikit-learn, LightGBM, Bayesian modeling, pandas, NumPy, Gemini API
-- **Web & Mobile:** TypeScript, React, Next.js, Vue / Nuxt, React Native, FastAPI, Tailwind CSS
-- **Cloud & Infra:** AWS (S3, Lambda), Firebase, GitHub Actions, Vercel, SQL
-
-<details>
-  <summary>More projects, honors & background</summary>
-
-**Earlier projects**
-- **[myco](https://github.com/nareshrajesh787/myco)** ([live](https://myco-zeta.vercel.app)) — Ecological restoration dashboard generating biochar/mycorrhizal prescriptions from soil data (`React`).
-- **[PeerPoint](https://github.com/nareshrajesh787/PeerPoint)** — AI-assisted rubric and peer-review platform (`Django`, `PostgreSQL`, `OpenAI`) · 2nd, Lanier Regional Tech Fair.
-- **[EcoSearch](https://github.com/nareshrajesh787/EcoSearch)** — Address-level climate data explorer (`Django`, `Open-Meteo`) · 2nd overall, West Hack'd.
-- **[CS50 AI](https://github.com/nareshrajesh787?tab=repositories&q=CS50AI)** — Search, propositional logic, and minimax agents (`Python`, `Pygame`).
-
-**Honors & education**
-- **Wharton Global High School Investment Competition** — Global Finalist (Top 10 of `5,000+` teams)
-- **National Merit Scholarship Program** — Semifinalist
-- **FBLA** — 3x National Winner (3rd Data Analysis, 6th MIS, 6th Digital Citizenship)
-- **TSA / DECA** — Georgia 1st in Cybersecurity (TSA); Georgia 2nd & 3x International Qualifier (DECA)
-- **Education** — West Forsyth HS (`1 / 657`, Class of 2027); Georgia Tech Dual Enrollment (CS 1301, Linear Algebra, Multivariable Calculus); Georgia Tech STEP Aerospace Engineering Intern (Summer 2025)
-
-</details>
+- **[Undercut](https://github.com/nareshrajesh787/undercut)** ([live](https://undercut-inky.vercel.app)) — Probabilistic Formula 1 race-strategy engine pairing hierarchical Bayesian lap-time inference with a closed-loop, safety-car-aware dynamic-programming pit optimizer running directly in the browser. Cuts half-distance remaining-time median error from `30.5 s` to `9.2 s` across `62` backtested races with calibrated uncertainty intervals.
+- **[Sargassum Forecast](https://github.com/nareshrajesh787/sargassum-forecast)** ([live](https://sargassum-forecast.vercel.app)) — End-to-end spatiotemporal coastal forecasting pipeline fusing NOAA/USF AFAI satellite detections, Lagrangian particle-drift simulation (`OpenDrift`), LightGBM ensembles, and exact knapsack crew allocation behind an automated daily CI and static API.
+- **[Grounded RAG Assistants](https://github.com/nareshrajesh787/mentorme-chatbot)** ([MentorMe](https://mentorme-chatbot.vercel.app) · [Autrey Mill](https://autrey-mill-chatbot.vercel.app)) — Citation-gated, bilingual retrieval-augmented assistants backed by Gemini File Search, robots-aware incremental crawling, fail-closed GitHub Actions knowledge sync, and deterministic PII/URL allowlist guardrails.
+- **[SpeechScore](https://github.com/nareshrajesh787/SpeechScore)** ([live](https://speech-score.vercel.app/)) — Real-time speech analytics and coaching platform orchestrating audio capture, word-level AssemblyAI timestamping, and rubric-grounded Gemini evaluation over a `FastAPI` + `React` + `Firebase` stack.
+- **[Clarity](https://github.com/nareshrajesh787/Clarity)** — Multimodal mobile emotion-inference pipeline combining facial-expression vision models, vocal acoustics, and NLP sentiment extraction over short-form video check-ins (`React Native`, `Expo`, `Gemini`).
+- **[myco](https://github.com/nareshrajesh787/myco)** ([live](https://myco-zeta.vercel.app)) — Precision ecological-restoration analytics dashboard modeling soil phosphorus recovery, mycorrhizal colonization trajectories, and site-level biochar prescriptions (`React`).
 
 ---
 
-Open to research, internships, and interesting engineering problems — [reach out by email](mailto:nareshrajesh787@gmail.com) or see full case studies at [nareshrajesh.vercel.app](https://nareshrajesh.vercel.app).
+**Get in touch:** [nareshrajesh787@gmail.com](mailto:nareshrajesh787@gmail.com) · [LinkedIn](https://www.linkedin.com/in/naresh-rajesh) · [nareshrajesh.vercel.app](https://nareshrajesh.vercel.app)
